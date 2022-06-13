@@ -1,0 +1,7 @@
+- [Difference between serialization and persistence (OCPJP forum at Coderanch)](https://coderanch.com/t/270170/certification/Difference-serialization-persistence)
+   - Persistence is the ability to maintain state of an object after a runtime session ends and restarts.
+   - Serialization is the process of saving the state of an object.
+   - De-Serialization is the process of retrieving state of an object from earlier saved state...
+- [java - what is difference between persistence and serialization? - Stack Overflow](https://stackoverflow.com/questions/20980418/what-is-difference-between-persistence-and-serialization)
+   - Persistence - a mechanism to allow you to keep status between executions of your application. Perhaps a database, maybe files, sometimes cache, in some cases very weird like in the cloud.
+   - Serialization - a way of representing an object in a serial form that allows it to be stored for later recovery.
